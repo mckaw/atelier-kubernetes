@@ -57,9 +57,9 @@ site-6899d7d7dc-nzpmg   1/1     Running   0          18m   10.42.2.6    k3d-lab-
 ## Exercice 6 — Portainer & Mario
 
 12. URL publique de votre Mario :
-    >
+    >https://super-duper-space-chainsaw-g4p7pp6j4rpc964p-8585.app.github.dev/
 13. Retrouvez le Deployment `mario` en ligne de commande. Portainer et `kubectl` parlent-ils au même composant ? Lequel ?
-    >
+    >Non. Portainer crée le même type d’objet Kubernetes Deployment que kubectl. Il l’envoie à l’API Server ; seule la façon de le créer diffère (interface graphique ou ligne de commande). Le Deployment Mario utilise ensuite un ReplicaSet pour maintenir son pod
 
 ## Bonus (facultatif)
 
